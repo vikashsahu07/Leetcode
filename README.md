@@ -7,6 +7,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vikashsahu07/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vikashsahu07/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/vikashsahu07/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Sorting
 |  |
@@ -50,4 +51,24 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vikashsahu07/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Two Pointers
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Binary Search
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
