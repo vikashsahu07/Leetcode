@@ -8,6 +8,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/vikashsahu07/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vikashsahu07/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0724-find-pivot-index](https://github.com/vikashsahu07/Leetcode/tree/master/0724-find-pivot-index) |
 | [1046-last-stone-weight](https://github.com/vikashsahu07/Leetcode/tree/master/1046-last-stone-weight) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/vikashsahu07/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Sorting
@@ -73,4 +74,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/vikashsahu07/Leetcode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
