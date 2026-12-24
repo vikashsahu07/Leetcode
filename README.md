@@ -60,6 +60,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/vikashsahu07/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/vikashsahu07/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0881-boats-to-save-people](https://github.com/vikashsahu07/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Binary Search
@@ -95,6 +96,7 @@
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/vikashsahu07/Leetcode/tree/master/0058-length-of-last-word) |
+| [0151-reverse-words-in-a-string](https://github.com/vikashsahu07/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0316-remove-duplicate-letters](https://github.com/vikashsahu07/Leetcode/tree/master/0316-remove-duplicate-letters) |
 ## Monotonic Stack
 |  |
